@@ -10,6 +10,8 @@ load_dotenv()
 
 BASE_URL = os.getenv("CONFLUENCE_BASE_URL", "https://nhsd-confluence.digital.nhs.uk").rstrip("/")
 TOKEN = os.getenv("CONFLUENCE_API_TOKEN")
+if not TOKEN:
+    raise SystemExit("ERROR: CONFLUENCE_API_TOKEN not set. Create a .env file or export it.")
 SPACE_KEY = os.getenv("CONFLUENCE_SPACE_KEY", "DAT")
 
 # --- CONFIGURE HERE ---
@@ -43,6 +45,7 @@ def get_page_by_id(page_id):
     res = requests.get(url, headers=headers)
     if res.status_code == 200:
         return res.json()
+    print(f"WARNING: Failed to fetch page {page_id} — HTTP {res.status_code}: {res.text[:200]}")
     return None
 
 def get_child_pages(parent_id):
@@ -51,6 +54,7 @@ def get_child_pages(parent_id):
     res = requests.get(url, headers=headers)
     if res.status_code == 200:
         return res.json().get("results", [])
+    print(f"WARNING: Failed to fetch children of {parent_id} — HTTP {res.status_code}: {res.text[:200]}")
     return []
 
 def preprocess_confluence_html(html_content):
