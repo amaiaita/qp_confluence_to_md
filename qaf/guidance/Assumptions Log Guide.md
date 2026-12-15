@@ -45,17 +45,17 @@ An assumptions log could include the following entries:
 | ELSI | Relating to Ethical, Legal and Social Implications (including Information Governance)  Example assumption: *During development phase, this work is covered by the Advanced Analytics Workstation DPIA.* | | | | | |
 | Clinical | Relating to assumptions about medical matters (including clinical safety)  Example assumption: *Code List X includes all relevant ICD10 codes to identify condition Y.* | | | | | |
 | Deployment | What will be needed to support future deployment and scalability to deliver envisioned business value?  Example assumption: *Team X will be responsible for weekly monitoring for model drift in predictions.* | | | | | |
-| **Quality** | Green - GREEN | Reliable assumption, well understood and documented.  For example, confirmed by SME, validated by directly relevant current data or validated by triangulation against several suitable sources of evidence. | | | | | |
-| Yellow - AMBER | Some evidence to support the assumption.  For example, a source with poor methodology or evidence that is a few years old. | | | | | |
-| Red - RED | Little evidence to support the assumption.  For example, an opinion or a limited data source with poor methodology. | | | | | |
+| **Quality** | <span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">GREEN</span> | Reliable assumption, well understood and documented.  For example, confirmed by SME, validated by directly relevant current data or validated by triangulation against several suitable sources of evidence. | | | | | |
+| <span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">AMBER</span> | Some evidence to support the assumption.  For example, a source with poor methodology or evidence that is a few years old. | | | | | |
+| <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> | Little evidence to support the assumption.  For example, an opinion or a limited data source with poor methodology. | | | | | |
 | UNKNOWN | Not yet determined (there should be an associated follow-up action) | | | | | |
-| **Impact** | Green - LOW | Marginal assumption having limited impact on the outputs, confirmed by sensitivity analysis. | | | | | |
-| Yellow - MEDIUM | Assumption with a relevant, but not critical, impact on the outputs. | | | | | |
-| Red - HIGH | Core assumption of the analysis; the output would be markedly affected if the assumption changed. | | | | | |
+| **Impact** | <span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">LOW</span> | Marginal assumption having limited impact on the outputs, confirmed by sensitivity analysis. | | | | | |
+| <span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">MEDIUM</span> | Assumption with a relevant, but not critical, impact on the outputs. | | | | | |
+| <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">HIGH</span> | Core assumption of the analysis; the output would be markedly affected if the assumption changed. | | | | | |
 | UNKNOWN | Not yet determined (there should be an associated follow-up action) | | | | | |
-| **Status** | Green - ACCEPTED | Assumption has been investigated, drawing on evidence to correctly assess quality and impact.  Where high impact uncertainty remains, mitigation has been put in place (for example, the potential impact is documented and communicated to / accepted by customer). | | | | | |
-| Yellow - INVESTIGATING | Assumption is under investigation - Quality and Impact assessments are subject to change but represent current assessment on limited evidence. | | | | | |
-| Red - UNEXPLORED | Assumption has not yet been investigated - Quality and Impact assessments represent pessimistic view. | | | | | |
+| **Status** | <span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">ACCEPTED</span> | Assumption has been investigated, drawing on evidence to correctly assess quality and impact.  Where high impact uncertainty remains, mitigation has been put in place (for example, the potential impact is documented and communicated to / accepted by customer). | | | | | |
+| <span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">INVESTIGATING</span> | Assumption is under investigation - Quality and Impact assessments are subject to change but represent current assessment on limited evidence. | | | | | |
+| <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">UNEXPLORED</span> | Assumption has not yet been investigated - Quality and Impact assessments represent pessimistic view. | | | | | |
 | REDUNDANT | Assumption no longer required due to change in approach. | | | | | |
 | **Evidence** | Very brief summary, and a link to evidence supporting the assumption.  *e.g. link to Confluence page containing analysis comparing test dataset to census data or embedded email from SME with their professional advice.* | | | | | | |
 | **Date reviewed** | The date on which this assumption (and its corresponding quality, impact, status and evidence) were reviewed | | | | | | |

@@ -104,12 +104,12 @@ def preprocess_confluence_html(html_content):
             if not colour_param:
                 colour_param = macro.find(["ac:parameter", "parameter"], attrs={"name": "colour"})
             title_text = title_param.get_text(strip=True) if title_param else ""
-            colour_text = colour_param.get_text(strip=True) if colour_param else ""
-            if colour_text and title_text:
-                display = f"{colour_text.capitalize()} - {title_text}"
+            colour_text = (colour_param.get_text(strip=True) if colour_param else "").lower()
+            display = title_text or colour_text or ""
+            if display and colour_text:
+                macro.replace_with(f"%%STATUS:{colour_text}:{display}%%")
             else:
-                display = title_text or colour_text or ""
-            macro.replace_with(display)
+                macro.replace_with(display)
 
         elif macro_name == "view-file":
             attachment = macro.find(["ri:attachment", "attachment"])
@@ -245,6 +245,23 @@ def postprocess_markdown(text, title=""):
 
     # 12. Strip $...$ Confluence macro remnants
     text = re.sub(r"\$([^$]+)\$", r"\1", text)
+
+    # 13. Convert status badge placeholders to inline HTML
+    status_colours = {
+        "green": "background-color:#dff0d8;color:#3c763d",
+        "yellow": "background-color:#fcf8e3;color:#8a6d3b",
+        "red": "background-color:#f2dede;color:#a94442",
+        "blue": "background-color:#d9edf7;color:#31708f",
+        "grey": "background-color:#e2e3e5;color:#383d41",
+    }
+    def replace_status(m):
+        colour, label = m.group(1), m.group(2)
+        style = status_colours.get(colour, "")
+        if style:
+            return (f'<span style="{style};padding:2px 8px;'
+                    f'border-radius:4px;font-weight:bold">{label}</span>')
+        return label
+    text = re.sub(r"%%STATUS:(\w+):(.+?)%%", replace_status, text)
 
     # 11. Ensure blank lines between consecutive paragraph-like lines
     #     (lines that aren't list items, table rows, headings, or blank)

@@ -29,13 +29,13 @@ Guidance
 
 ### RAG ratings
 
-Grey - NA If the quality dimension is not suitable for the project it does not need to be filled out. This needs to be a conversation with your Quality Assurer.
+<span style="background-color:#e2e3e5;color:#383d41;padding:2px 8px;border-radius:4px;font-weight:bold">NA</span> If the quality dimension is not suitable for the project it does not need to be filled out. This needs to be a conversation with your Quality Assurer.
 
-Red - RED Requires immediate attention to enable delivery of a quality output
+<span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> Requires immediate attention to enable delivery of a quality output
 
-Yellow - Amber Will require attention before outputs are finalised and shared with customer / used to support decision making
+<span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">Amber</span> Will require attention before outputs are finalised and shared with customer / used to support decision making
 
-Green - green Sufficient and clear.
+<span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">green</span> Sufficient and clear.
 
 Refer also to the more detailed RAG guidance for each dimension.
 
@@ -45,28 +45,28 @@ See - **How to run a quality assurance meeting.**
 
 | ID | Dimension | Evidence | RAG | Date reviewed | Recommendations | Updates |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **[🪜 Proportionate QA](../%F0%9F%AA%9C%20Proportionate%20QA.md)** Details... |  | Red - RED |  |  |  |
-| 2 | **[📃 Agreed Commission](../%F0%9F%93%83%20Agreed%20Commission.md)** Details... |  | Red - RED |  |  |  |
-| 3 | **[🙋‍♂️ Roles & Responsibilities](../%F0%9F%99%8B%E2%80%8D%E2%99%82%EF%B8%8F%20Roles%20%26%20Responsibilities.md)** Details... |  | Red - RED |  |  |  |
-| 4 | **[🤝 Stakeholder Engagement](../%F0%9F%A4%9D%20Stakeholder%20Engagement.md)** Details... |  | Red |  |  |  |
-| 5 | **[📋 User Requirements](../%F0%9F%93%8B%20User%20Requirements.md)** Details... |  | Red - red |  |  |  |
-| 6 | **[🔐 Information Governance](../%F0%9F%94%90%20Information%20Governance.md)** Details... |  | Red - red |  |  |  |
-| 7 | **[⚖️ Ethics & Fairness](../%E2%9A%96%EF%B8%8F%20Ethics%20%26%20Fairness.md)** Details... |  | Red - red |  |  |  |
-| 8 | **[🛠️ Resourcing & Skills](../%F0%9F%9B%A0%EF%B8%8F%20Resourcing%20%26%20Skills.md)** Details... |  | Red - RED |  |  |  |
-| 9 | **[📊 Data](../%F0%9F%93%8A%20Data.md)** Details... |  | Red - red |  |  |  |
-| 10 | **[💻 Tools and Environment](../%F0%9F%92%BB%20Tools%20and%20Environment.md)** Details... |  | Red - red |  |  |  |
-| 11 | **[🧪 Approach & Methodology](../%F0%9F%A7%AA%20Approach%20%26%20Methodology.md)** Details... |  | Red - RED |  |  |  |
-| 12 | **[💭 Assumptions](../%F0%9F%92%AD%20Assumptions.md)** Details... |  | Red - RED |  |  |  |
-| 13 | **[👨‍💻 Coding Quality](../%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md)** Details... |  | Red - RED |  |  |  |
-| 14 | **[👀 Peer Review](../%F0%9F%91%80%20Peer%20Review.md)** Details... |  | Red - RED |  |  |  |
-| 15 | **📣 Communication & Marketing** Details... |  | Red - RED |  |  |  |
-| 16 | **[🌐 Community Engagement](../%F0%9F%8C%90%20Community%20Engagement.md)** Details... |  | Red - RED |  |  |  |
-| 17 | **[📖 Documentation](../%F0%9F%93%96%20Documentation.md)** Details... |  | Red - RED |  |  |  |
-| 18 | **[🔎 Transparency](../%F0%9F%94%8E%20Transparency.md)** Details... |  | Red - RED |  |  |  |
-| 19 | **[🗺️ Roadmap](../%F0%9F%97%BA%EF%B8%8F%20Roadmap.md)** Details... | DS\_yyy: Roadmap _(internal Confluence link)_ | Red - red |  |  |  |
-| 20 | **[⚠️ Risk Management](../%E2%9A%A0%EF%B8%8F%20Risk%20Management.md)** Details... |  | Red - RED |  |  |  |
-| 21 | **[🧑‍🏫 Lessons Learned](../%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB%20Lessons%20Learned.md)** Details... |  | Red - RED |  |  |  |
-| 22 | **[📦 Project Closure](../%F0%9F%93%A6%20Project%20Closure.md)** Details... |  | Red - RED |  |  |  |
+| 1 | **[🪜 Proportionate QA](../%F0%9F%AA%9C%20Proportionate%20QA.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 2 | **[📃 Agreed Commission](../%F0%9F%93%83%20Agreed%20Commission.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 3 | **[🙋‍♂️ Roles & Responsibilities](../%F0%9F%99%8B%E2%80%8D%E2%99%82%EF%B8%8F%20Roles%20%26%20Responsibilities.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 4 | **[🤝 Stakeholder Engagement](../%F0%9F%A4%9D%20Stakeholder%20Engagement.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 5 | **[📋 User Requirements](../%F0%9F%93%8B%20User%20Requirements.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 6 | **[🔐 Information Governance](../%F0%9F%94%90%20Information%20Governance.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 7 | **[⚖️ Ethics & Fairness](../%E2%9A%96%EF%B8%8F%20Ethics%20%26%20Fairness.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 8 | **[🛠️ Resourcing & Skills](../%F0%9F%9B%A0%EF%B8%8F%20Resourcing%20%26%20Skills.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 9 | **[📊 Data](../%F0%9F%93%8A%20Data.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 10 | **[💻 Tools and Environment](../%F0%9F%92%BB%20Tools%20and%20Environment.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 11 | **[🧪 Approach & Methodology](../%F0%9F%A7%AA%20Approach%20%26%20Methodology.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 12 | **[💭 Assumptions](../%F0%9F%92%AD%20Assumptions.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 13 | **[👨‍💻 Coding Quality](../%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 14 | **[👀 Peer Review](../%F0%9F%91%80%20Peer%20Review.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 15 | **📣 Communication & Marketing** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 16 | **[🌐 Community Engagement](../%F0%9F%8C%90%20Community%20Engagement.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 17 | **[📖 Documentation](../%F0%9F%93%96%20Documentation.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 18 | **[🔎 Transparency](../%F0%9F%94%8E%20Transparency.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 19 | **[🗺️ Roadmap](../%F0%9F%97%BA%EF%B8%8F%20Roadmap.md)** Details... | DS\_yyy: Roadmap _(internal Confluence link)_ | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">red</span> |  |  |  |
+| 20 | **[⚠️ Risk Management](../%E2%9A%A0%EF%B8%8F%20Risk%20Management.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 21 | **[🧑‍🏫 Lessons Learned](../%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB%20Lessons%20Learned.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
+| 22 | **[📦 Project Closure](../%F0%9F%93%A6%20Project%20Closure.md)** Details... |  | <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">RED</span> |  |  |  |
 
 ## Record of Quality Meetings
 
