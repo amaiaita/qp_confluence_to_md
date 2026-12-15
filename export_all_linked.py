@@ -61,6 +61,10 @@ def preprocess_confluence_html(html_content):
     """Converts internal Confluence XHTML macros and link elements into standard HTML."""
     soup = BeautifulSoup(html_content, "html.parser")
 
+    for cell in soup.find_all(["td", "th"]):
+        cell.attrs.pop("colspan", None)
+        cell.attrs.pop("rowspan", None)
+
     for macro in soup.find_all(["ac:structured-macro", "structured-macro"]):
         macro_name = macro.get("ac:name", macro.get("name", ""))
 

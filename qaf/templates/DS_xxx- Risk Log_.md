@@ -18,24 +18,24 @@ Guidance
 
 ## Table explainer
 
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Risk or Issue** | Risk | A Risk is something that might happen but has not yet happened. | | | | | |
-| Issue | An Issue is something that has already happened or will definitely happen, and will impact on the project. | | | | | |
-| **Description** | * *There is a risk that X, which would result in...* (Risk) * *X has / will occur, resulting in...* (Issue) | | | | | | |
-| **Impact** | VERY LOW → VERY HIGH | Assess the relative impact of the risk on the objectives of your project (including time, quality and cost).  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range.  HIGH or VERY HIGH impact risks are not usually possible to TOLERATE; VERY HIGH impact risks may need to be escalated outside of the project team (assuming non-negligible likelihood). | | | | | |
-| NONE | Redundant risk/issue which will no longer impact the project (e.g. due to effective mitigation or change of project scope) | | | | | |
-| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand impact) | | | | | |
-| **Likelihood** | VERY LOW → VERY HIGH | Assess the relative likelihood of the risk on the objectives of your project.  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range. | | | | | |
-| N/A | Issues have already occurred or are certain to do so. | | | | | |
-| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand likelihood) | | | | | |
-| **Strategy** | TREAT | Constrain the risk (Impact and/or Likelihood) by taking mitigating action(s). | | | | | |
-| TOLERATE | Accept or retain the risk. The level of residual risk exposure may be acceptable, and no further actions are necessary (or possible). Or the risk is sufficiently low that treatment is not considered cost effective. | | | | | |
-| TERMINATE | Avoid the risk by deciding not to start or continue with the activity that gives rise to the risk - for example by re-scoping the project. | | | | | |
-| TRANSFER | 'Outsource' the risk by passing the impacts to another party - for example, by insurance. This is not often available in our setting. Make sure all aspects of the risk (including reputational) are considered. | | | | | |
-| **Action(s)** | Actions to be taken to deliver the risk strategy - ideally a link to a Jira ticket to complete or monitor completion of the associated task. | | | | | | |
-| **Date Reviewed** | Date on which Risk/Issue was last reviewed - ensure that Impact/Likelihood and strategy show the current position. | | | | | | |
-| **Comments** | If helpful to briefly note how a risk/issue has evolved (remember you also have version history on this page, so keep it brief). | | | | | | |
+|  |  |  |
+| --- | --- | --- |
+| **Risk or Issue** | Risk | A Risk is something that might happen but has not yet happened. |
+| Issue | An Issue is something that has already happened or will definitely happen, and will impact on the project. |
+| **Description** | * *There is a risk that X, which would result in...* (Risk) * *X has / will occur, resulting in...* (Issue) |
+| **Impact** | VERY LOW → VERY HIGH | Assess the relative impact of the risk on the objectives of your project (including time, quality and cost).  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range.  HIGH or VERY HIGH impact risks are not usually possible to TOLERATE; VERY HIGH impact risks may need to be escalated outside of the project team (assuming non-negligible likelihood). |
+| NONE | Redundant risk/issue which will no longer impact the project (e.g. due to effective mitigation or change of project scope) |
+| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand impact) |
+| **Likelihood** | VERY LOW → VERY HIGH | Assess the relative likelihood of the risk on the objectives of your project.  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range. |
+| N/A | Issues have already occurred or are certain to do so. |
+| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand likelihood) |
+| **Strategy** | TREAT | Constrain the risk (Impact and/or Likelihood) by taking mitigating action(s). |
+| TOLERATE | Accept or retain the risk. The level of residual risk exposure may be acceptable, and no further actions are necessary (or possible). Or the risk is sufficiently low that treatment is not considered cost effective. |
+| TERMINATE | Avoid the risk by deciding not to start or continue with the activity that gives rise to the risk - for example by re-scoping the project. |
+| TRANSFER | 'Outsource' the risk by passing the impacts to another party - for example, by insurance. This is not often available in our setting. Make sure all aspects of the risk (including reputational) are considered. |
+| **Action(s)** | Actions to be taken to deliver the risk strategy - ideally a link to a Jira ticket to complete or monitor completion of the associated task. |
+| **Date Reviewed** | Date on which Risk/Issue was last reviewed - ensure that Impact/Likelihood and strategy show the current position. |
+| **Comments** | If helpful to briefly note how a risk/issue has evolved (remember you also have version history on this page, so keep it brief). |
 
 |  | Risk or Issue | Description | Impact | Likelihood | Strategy | Action(s) | Date Reviewed | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

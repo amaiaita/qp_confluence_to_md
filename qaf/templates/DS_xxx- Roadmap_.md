@@ -79,16 +79,16 @@ Dependencies Guidance
 
 ### Table explainer
 
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Description** | * *In order to complete X we require Y*   or   * *If Y does not occur, then Z* | | | | | | |
-| **Importance** | VERY LOW → VERY HIGH | Assess the relative importance of the of the dependency to delivery of project objectives.  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range. | | | | | |
-| COMPLETE | Dependency has now been removed (e.g. through delivery of required component / completion of required action).  Do not mark COMPLETE if there is (for example) an ongoing maintenance requirement. | | | | | |
-| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand impact) | | | | | |
-| **Source** | What system / team / organisation / person / event? | | | | | | |
-| **Action(s)** | Associated actions, if any. Ideally a link to a Jira ticket to complete or monitor completion of the associated task.  Might include periodic monitoring of dependency progress. | | | | | | |
-| **Date Reviewed** | Date on which dependency was last reviewed. | | | | | | |
-| **Comments** | If helpful to briefly note how a dependency has evolved (remember you also have version history on this page). | | | | | | |
+|  |  |
+| --- | --- |
+| **Description** | * *In order to complete X we require Y*   or   * *If Y does not occur, then Z* |
+| **Importance** | VERY LOW → VERY HIGH | Assess the relative importance of the of the dependency to delivery of project objectives.  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range. |
+| COMPLETE | Dependency has now been removed (e.g. through delivery of required component / completion of required action).  Do not mark COMPLETE if there is (for example) an ongoing maintenance requirement. |
+| UNKNOWN | Not yet determined (there should be an associated follow-up action to understand impact) |
+| **Source** | What system / team / organisation / person / event? |
+| **Action(s)** | Associated actions, if any. Ideally a link to a Jira ticket to complete or monitor completion of the associated task.  Might include periodic monitoring of dependency progress. |
+| **Date Reviewed** | Date on which dependency was last reviewed. |
+| **Comments** | If helpful to briefly note how a dependency has evolved (remember you also have version history on this page). |
 
 |  | Description | Importance | Source | Action(s) | Date Reviewed | Comments |
 | --- | --- | --- | --- | --- | --- | --- |
