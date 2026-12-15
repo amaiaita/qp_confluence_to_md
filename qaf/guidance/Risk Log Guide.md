@@ -102,7 +102,7 @@ An **Issue** is something that has happened (or is certain to happen) and now ha
 
 ### **Description**
 
-Describe risks in this form: "**T****here is a risk that... which would result in...**". This will help clarify exactly what the risk is.
+Describe risks in this form: "**There is a risk that... which would result in...**". This will help clarify exactly what the risk is.
 
 For example:
 

@@ -263,6 +263,9 @@ def postprocess_markdown(text, title=""):
     text = re.sub(r"\*\*([A-Za-z])\\\*\\\*\*\*", r"**\1", text)
     text = text.replace("\\*\\*", "**")
 
+    # 5b. Merge adjacent bold markers (**X****Y** → **XY**)
+    text = re.sub(r"\*\*\*\*", "", text)
+
     # 8. Convert raw inline URLs: text (<https://url>) → [text](url)
     text = re.sub(
         r"(\w[\w\s]+?)\s*\(<(https?://[^>]+)>\)",

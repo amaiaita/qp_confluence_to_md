@@ -111,7 +111,7 @@ These principles apply to the use of confidential information within health and 
 
 **Principle 3:** Use the minimum necessary confidential information
 
-**P****rinciple 4:** Access to confidential information should be on a strict need-to-know basis
+**Principle 4:** Access to confidential information should be on a strict need-to-know basis
 
 **Principle 5:** Everyone with access to confidential information should be aware of their responsibilities
 
