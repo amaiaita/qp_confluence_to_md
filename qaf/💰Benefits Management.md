@@ -46,12 +46,9 @@
 #### Supporting guidance:
 
 * Benefits Hub _(internal Confluence link)_: why benefits matter, the benefits lifecycle and where to start
-   <br>- Benefits Framework: the 14 benefit categories, with worked examples and measures
-
-   <br>- Benefits Scoping Workshop: a 90-minute session plan for the light-touch route
-
-   <br>- Theory of Change: each component, from problem statement to impact
-
-   <br>- Developing a Theory of Change: the step-by-step process, from prep work to sign-off
+    + Benefits Framework: the 14 benefit categories, with worked examples and measures
+    + Benefits Scoping Workshop: a 90-minute session plan for the light-touch route
+    + Theory of Change: each component, from problem statement to impact
+    + Developing a Theory of Change: the step-by-step process, from prep work to sign-off
 * External: [The Analysis Function Theory of Change toolkit](https://analysisfunction.civilservice.gov.uk/policy-store/the-analysis-function-theory-of-change-toolkit/)
 * External: [The Magenta Book](https://www.gov.uk/government/publications/the-magenta-book) and [Guidance on the impact evaluation of AI interventions](https://www.gov.uk/government/publications/the-magenta-book/guidance-on-the-impact-evaluation-of-ai-interventions-html)

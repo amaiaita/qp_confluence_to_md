@@ -69,13 +69,12 @@ As mentioned above, Quality Assurance should be done throughout the life cycle o
 However, there are stages of the project where some parts of Quality Assurance will focus on:
 
 * Customer engagement phase:
-   <br>- Challenging and testing the understanding of the problem.
-
-   <br>- Challenging the requirements, boundaries and scope and assessing whether sufficient views have been considered.
+    + Challenging and testing the understanding of the problem.
+    + Challenging the requirements, boundaries and scope and assessing whether sufficient views have been considered.
 * Design and conduct of analysis phase:
-   <br>- Ensuring the level of quality checking of the analysis is appropriate for the decision being supported.
+    + Ensuring the level of quality checking of the analysis is appropriate for the decision being supported.
 * Delivery of the analysis phase:
-   <br>- Ensuring a suitable audit trail is in place that clarifies the level of validation, scope, and risks associated with the analysis.
+    + Ensuring a suitable audit trail is in place that clarifies the level of validation, scope, and risks associated with the analysis.
 
 ### How to run a QA meeting
 

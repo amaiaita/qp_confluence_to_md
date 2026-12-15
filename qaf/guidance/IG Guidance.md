@@ -44,18 +44,14 @@ In NHS England/NHS Digital context, “Direction,” “Mandate,” and “Other
   It tells that we *must* do something – for example, collect a specific dataset from all NHS trusts, or share data with another public body for a defined purpose.
 * **Examples:**
 
-   <br>- *The [COVID-19 Public Health Directions 2020](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/covid-19-public-health-directions-2020)* required NHS Digital to collect and share data to support the pandemic response.
-
-   <br>- [OpenSAFELY Data Analytics Service](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/data-provision-notices-dpns/opensafely-data-analytics-service?utm_source=chatgpt.com) Data Provision, requires NHS England to establish and manage a system for accessing pseudonymised GP data to support audit, evaluation, research, and public health planning.
+    + *The [COVID-19 Public Health Directions 2020](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/secretary-of-state-directions/covid-19-public-health-directions-2020)* required NHS Digital to collect and share data to support the pandemic response.
+    + [OpenSAFELY Data Analytics Service](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/data-provision-notices-dpns/opensafely-data-analytics-service?utm_source=chatgpt.com) Data Provision, requires NHS England to establish and manage a system for accessing pseudonymised GP data to support audit, evaluation, research, and public health planning.
 * **How to know if it applies:**
 
-   <br>- Check the **[Directions and Data Provision Notices](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices)** page on NHS Digital’s site and [Data Provision Notices](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/data-provision-notices-dpns?utm_source=chatgpt.com) on NHS England's site
-
-   <br>- Look for a Direction that names the dataset or purpose you are working with.
-
-   <br>- If the dataset you are using was collected under a Direction, that Direction is part of your legal basis for using it.
-
-   <br>- Often, your IG or data access approval pack will reference the relevant Direction if it applies.
+    + Check the **[Directions and Data Provision Notices](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices)** page on NHS Digital’s site and [Data Provision Notices](https://digital.nhs.uk/about-nhs-digital/corporate-information-and-documents/directions-and-data-provision-notices/data-provision-notices-dpns?utm_source=chatgpt.com) on NHS England's site
+    + Look for a Direction that names the dataset or purpose you are working with.
+    + If the dataset you are using was collected under a Direction, that Direction is part of your legal basis for using it.
+    + Often, your IG or data access approval pack will reference the relevant Direction if it applies.
 
 ---
 
@@ -69,16 +65,13 @@ In NHS England/NHS Digital context, “Direction,” “Mandate,” and “Other
   It provides the high-level policy and strategic basis for activities, including those involving data.
 * **Examples:**
 
-   <br>- [Road to recovery: the government's 2025 mandate to NHS England](https://www.gov.uk/government/publications/road-to-recovery-the-governments-2025-mandate-to-nhs-england/road-to-recovery-the-governments-2025-mandate-to-nhs-england).
-
-   <br>- The [*NHS Mandate 2023–2024*](https://www.gov.uk/government/publications/nhs-mandate-2023/the-governments-2023-mandate-to-nhs-england) includes "cut NHS waiting lists and recover performance" which could underpin certain data projects.
+    + [Road to recovery: the government's 2025 mandate to NHS England](https://www.gov.uk/government/publications/road-to-recovery-the-governments-2025-mandate-to-nhs-england/road-to-recovery-the-governments-2025-mandate-to-nhs-england).
+    + The [*NHS Mandate 2023–2024*](https://www.gov.uk/government/publications/nhs-mandate-2023/the-governments-2023-mandate-to-nhs-england) includes "cut NHS waiting lists and recover performance" which could underpin certain data projects.
 * **How to know if it applies:**
 
-   <br>- If your project is directly delivering on an NHS Mandate objective, you can cite it.
-
-   <br>- These are often relevant for high-level strategic initiatives or system-wide programmes (e.g., elective recovery, integrated care).
-
-   <br>- Mandates tend to be broad, so you’ll usually still need a more specific Direction, DPN, or other legal basis for the actual data processing.
+    + If your project is directly delivering on an NHS Mandate objective, you can cite it.
+    + These are often relevant for high-level strategic initiatives or system-wide programmes (e.g., elective recovery, integrated care).
+    + Mandates tend to be broad, so you’ll usually still need a more specific Direction, DPN, or other legal basis for the actual data processing.
 
 ---
 

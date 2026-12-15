@@ -251,7 +251,9 @@ def postprocess_markdown(text, title=""):
     text = re.sub(r"\\\* ", "- ", text)
 
     # 4. Convert + separators to line breaks in table cells
-    text = re.sub(r" \+ (?=[A-Z\*\[])", r"<br>- ", text)
+    def convert_plus_in_tables(m):
+        return re.sub(r" \+ (?=[A-Z\*\[])", r"<br>- ", m.group(0))
+    text = re.sub(r"^\|.*\|$", convert_plus_in_tables, text, flags=re.MULTILINE)
 
     # 3. Fix broken italic underscores (space between _ and text)
     text = re.sub(r"(?<!\w)_ (\S)", r"_\1", text)

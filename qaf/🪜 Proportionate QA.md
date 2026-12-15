@@ -36,9 +36,8 @@ How to run an Analytical Quality Assurance Meeting _(internal Confluence link)_
 * If your project involves creating a model or any significant analysis, it must be submitted to the [Business Critical Model register](https://nhs.sharepoint.com/sites/X24_DataAnalytics/SitePages/Business%20Critical%20Models.aspx) as soon as possible, regardless of your triage assessment. If deemed Business Critical, you will need to complete and submit the [QA Review Framework template](https://nhs.sharepoint.com/:x:/r/sites/ModelQualityAssurance/Shared/NHSE%20Model%20QA%20Template.xlsm).
 * Any outputs that will have a clinical impact must undergo a clinical assurance process. You will also need to consider whether the output is classified as a [medical device](https://www.hra.nhs.uk/planning-and-improving-research/research-planning/how-were-supporting-data-driven-technology/overview-legal-requirements-using-health-and-care-data-development-and-deployment-data-driven-technologies/4-checklist-standards-codes-and-approvals/#three) and will need to be regulated by the MHRA.
 * The [Algorithmic Transparency Recording Standard (ATRS) template](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) should be completed for any algorithmic tools which:
-   <br>- Have a significant influence on a decision-making process with public effect
-
-   <br>- Directly interact with the general public
+    + Have a significant influence on a decision-making process with public effect
+    + Directly interact with the general public
 * It's not common with our projects, but if you're producing any official statistics you should check and follow the [Code of Practice for Statistics](https://osr.statisticsauthority.gov.uk/the-code-of-practice-for-statistics/)
 
 **Possible Evidence:**

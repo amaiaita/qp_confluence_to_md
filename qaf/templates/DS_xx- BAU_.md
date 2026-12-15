@@ -20,24 +20,20 @@
 ### **Resource Management & Communication**
 
 * Ensure **at least two individuals** have access to the DAE platform and relevant permissions.
-   <br>- Rotate DS analysts annually to maintain continuity and resilience.
+    + Rotate DS analysts annually to maintain continuity and resilience.
 * **Maintain a live access log** documenting support leads:
-   <br>- Stakeholder
-
-   <br>- Other experts and involved teams
-
-   <br>- Data Scientist
+    + Stakeholder
+    + Other experts and involved teams
+    + Data Scientist
 
 ### **Handover & Documentation**
 
 * Develop a **video walkthrough** covering xyz.
 * Create a **written runbook** (stands up to time better than a video):
 
-   <br>- Include annotated screenshots
-
-   <br>- Ensure runbook version aligned with the deployed pipeline
-
-   <br>- Store both video and runbook in Confluence - Links to relevant pages
+    + Include annotated screenshots
+    + Ensure runbook version aligned with the deployed pipeline
+    + Store both video and runbook in Confluence - Links to relevant pages
 * Include links to instructions on onboarding
 
 ### **BAU Activities – Data Science**
