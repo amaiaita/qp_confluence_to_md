@@ -125,6 +125,22 @@ def preprocess_confluence_html(html_content):
             else:
                 macro.replace_with("")
 
+        elif macro_name == "panel":
+            title_param = macro.find(["ac:parameter", "parameter"], attrs={"ac:name": "title"})
+            if not title_param:
+                title_param = macro.find(["ac:parameter", "parameter"], attrs={"name": "title"})
+            title_text = title_param.get_text(strip=True) if title_param else ""
+            body_el = macro.find(["ac:rich-text-body", "rich-text-body"])
+            wrapper = soup.new_tag("div")
+            if title_text:
+                heading = soup.new_tag("h4")
+                heading.string = title_text
+                wrapper.append(heading)
+            if body_el:
+                for child in list(body_el.children):
+                    wrapper.append(child.extract() if hasattr(child, 'extract') else child)
+            macro.replace_with(wrapper)
+
         else:
             body_el = macro.find(["ac:rich-text-body", "rich-text-body"])
             if body_el:
@@ -149,6 +165,11 @@ def preprocess_confluence_html(html_content):
         task_list.replace_with(replacement)
 
     for ac_link in soup.find_all(["ac:link", "link"]):
+        ri_attachment = ac_link.find(["ri:attachment", "attachment"])
+        if ri_attachment:
+            ac_link.decompose()
+            continue
+
         ri_page = ac_link.find(["ri:page", "page"])
         link_text_el = ac_link.find(["ac:plain-text-link-body", "ac:link-body", "plain-text-link-body", "link-body"])
 

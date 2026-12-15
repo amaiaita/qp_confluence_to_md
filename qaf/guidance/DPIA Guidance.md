@@ -2,11 +2,13 @@
 
 The guidance on this page has been drawn from a presentation given by the Privacy, Transparency and Trust (PTT) team.
 
- 20250619 - An Introduction to Data Protection Impact Assessments.pptx
+##### Key Documents
 
  [Presentation Recording](https://nhs-my.sharepoint.com/personal/tebba_rabani_nhs_net/_layouts/15/stream.aspx?id=%2Fpersonal%2Ftebba%5Frabani%5Fnhs%5Fnet%2FDocuments%2FRecordings%2FAn%20introduction%20to%20DPIAs%2D20250619%5F140201%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E18a945b9%2D517c%2D403f%2D9d9c%2Ddee1bf44c303)
 
 [DPIA Procedure](https://nhs.sharepoint.com/:w:/r/sites/CIG/Shared%20Documents/Procedures/20260804%20DPIA%20procedure%20v1.2%20(final).docx?d=we294bc5d4769492f8cf2d4b17e746fd6&csf=1&web=1&e=aKakRr)
+
+##### Additonal Resources
 
 [NHS England’s Information Governance and Data Protection Policies](https://nhs.sharepoint.com/sites/NationalPolicyRepository/SitePages/NHSE%20policies/Information%20Governance%20Policy.aspx?csf=1&web=1&e=5Ef1fS&CID=1284c714-2936-4738-a33a-bd348a021cac)
 
@@ -19,6 +21,8 @@ The guidance on this page has been drawn from a presentation given by the Privac
 [Home | The CoreStream Platform](https://nhsplatform.corestream.co.uk/home)
 
 PTT email: [england.pttigadvice@nhs.net](mailto:england.pttigadvice@nhs.net)
+
+##### Glossary
 
 **API**: Application Programming Interface
 

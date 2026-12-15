@@ -50,11 +50,15 @@ Your project is unlikely to have many of these. But in a Data Science project, y
 
  
 
+##### Business Critical Models
+
 Data Science models that are business critical should be subject to thorough quality assurance, which itself includes quantification and logging of the risks associated with deploying the model.
 
 These considerations are currently out of scope for this guidance page.
 
 [Model Quality Assurance and Business Critical Models](./Model%20Quality%20Assurance%20and%20Business%20Critical%20Models.md)
+
+##### Data Hazards
 
 Data Hazards could be considered a category of risk. So you should consider some of these as potential risks for your project.
 
