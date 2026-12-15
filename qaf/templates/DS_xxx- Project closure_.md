@@ -20,42 +20,12 @@ See the below list for activities to complete when closing your project.
 
 Strongly encouraged:
 
-6028
+Deliver a presentation  
 
-da7cd27d-191a-481d-b063-bc825fe6d611
+Create or update the project page on the DS website  
 
-incomplete
+Ensure documentation of all standard BAU processes  
 
-Deliver a presentation
+Create or update project KERs  
 
-6029
-
-e6005336-9a10-4e1f-8242-88b50ffd563b
-
-incomplete
-
-Create or update the project page on the DS website
-
-7548
-
-ecc5a07f-2f63-47e6-ac1a-75ef2bf719dd
-
-incomplete
-
-Ensure documentation of all standard BAU processes 
-
-6030
-
-b7345fd2-33e3-4f62-9391-d66042572fb2
-
-incomplete
-
-Create or update project KERs 
-
-6031
-
-00bf2c07-ef85-440f-bbf3-af9552409160
-
-incomplete
-
-Finalise projects lessons learnt 
+Finalise projects lessons learnt

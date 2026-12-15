@@ -128,6 +128,22 @@ def preprocess_confluence_html(html_content):
             else:
                 macro.decompose()
 
+    for task_list in soup.find_all(["ac:task-list", "task-list"]):
+        items = []
+        for task in task_list.find_all(["ac:task", "task"]):
+            status_el = task.find(["ac:task-status", "task-status"])
+            body_el = task.find(["ac:task-body", "task-body"])
+            status = status_el.get_text(strip=True) if status_el else "incomplete"
+            body_text = body_el.get_text(strip=True) if body_el else ""
+            if body_text:
+                items.append(body_text)
+        replacement = soup.new_tag("span")
+        for i, item in enumerate(items):
+            if i > 0:
+                replacement.append(soup.new_tag("br"))
+            replacement.append(item)
+        task_list.replace_with(replacement)
+
     for ac_link in soup.find_all(["ac:link", "link"]):
         ri_page = ac_link.find(["ri:page", "page"])
         link_text_el = ac_link.find(["ac:plain-text-link-body", "ac:link-body", "plain-text-link-body", "link-body"])

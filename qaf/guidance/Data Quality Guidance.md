@@ -29,12 +29,12 @@ Data quality isn’t a one-off task - it must be embedded at **every stage** of
 
 | **Stage in Data Science Lifecycle** | **Data Quality Activities** |
 | --- | --- |
-| **Data Scoping & Acquisition** | 17 7c59cc94-ce01-4316-84f6-3a4d086ee733 incomplete Check source definitions, metadata, and business meaning.  18 590c9ca0-4012-468d-b8da-2a51cd9b30b9 incomplete Validate the initial schema: data types, ranges, and required fields.  19 69127064-4175-412f-b2cf-b269cd567b61 incomplete Confirm data availability, refresh frequency, and known limitations. |
-| **Data Ingestion & Preprocessing** | 20 2d7c2072-c42b-43c9-901d-9418ca6c98c3 incomplete Run automated checks for schema drift, nulls, duplicates, and invalid values.  21 1335ae83-bca1-4575-b029-d75ce1d6c158 incomplete Apply transformations that enforce data types, formats, and ranges. |
-| **Exploratory Data Analysis (EDA)** | 22 88a3e00b-3b13-4f33-9671-f9db4e5ce9b1 incomplete Look for unexpected patterns, outliers, spikes, and missingness.  23 b3f1251b-2f73-478f-985c-f9e14e92bbf1 incomplete Check for distribution shifts or categorical imbalance.  24 ad58bc79-a720-4ec1-99d5-47e0cdae8eba incomplete Validate assumptions about the data before modelling. |
-| **Feature Engineering** | 25 6ea72269-0da3-46c6-a806-49991c5749a5 incomplete Ensure engineered variables reflect real business logic (e.g. dates, age ranges).  26 d59dd59c-0e9b-454c-8e50-44dda92bc27b incomplete Check for inconsistent derivations or faulty calculations.  27 504de201-d267-452e-a2ee-472a3c8100d6 incomplete Check that new features behave consistently across time periods and groups. |
-| **Model Training & Validation** | 28 fda6cd11-24dd-4950-85e6-3982b21e4050 incomplete Validate training / validation / test splits for representativeness.   29 91101982-0b2a-4941-9252-df2dd341a306 incomplete Ensure no pipeline steps introduce new inconsistencies. |
-| **Deployment & Monitoring** | 30 cb51d2ff-f470-451f-ad25-abba595057e4 incomplete Monitor live data quality over time (key data quality metrics).  31 49579fcb-63be-4e52-bd2c-fc7fdf5096a7 incomplete Alert when production data violates expectations.  32 54c17801-599d-43ef-99f8-80de53ed4328 incomplete Validate that model inputs remain within trained bounds. |
+| **Data Scoping & Acquisition** | Check source definitions, metadata, and business meaning. Validate the initial schema: data types, ranges, and required fields. Confirm data availability, refresh frequency, and known limitations. |
+| **Data Ingestion & Preprocessing** | Run automated checks for schema drift, nulls, duplicates, and invalid values. Apply transformations that enforce data types, formats, and ranges. |
+| **Exploratory Data Analysis (EDA)** | Look for unexpected patterns, outliers, spikes, and missingness. Check for distribution shifts or categorical imbalance. Validate assumptions about the data before modelling. |
+| **Feature Engineering** | Ensure engineered variables reflect real business logic (e.g. dates, age ranges). Check for inconsistent derivations or faulty calculations. Check that new features behave consistently across time periods and groups. |
+| **Model Training & Validation** | Validate training / validation / test splits for representativeness. Ensure no pipeline steps introduce new inconsistencies. |
+| **Deployment & Monitoring** | Monitor live data quality over time (key data quality metrics). Alert when production data violates expectations. Validate that model inputs remain within trained bounds. |
 
 Resources to check out:
 

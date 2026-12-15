@@ -32,7 +32,7 @@ Title it with a version number and the date confirmed - as per the Version Histo
 
 | Quarter | TRL (end of Qtr) | Workstream A: [name] | Workstream B: [name] |
 | --- | --- | --- | --- |
-| **YY/YY Q1** (Apr–Jun) |  | Goal: xxx   7232 92e1b47e-5bfe-43c6-a82b-ff83366b9a1a incomplete Deliverable 1  7233 169c543f-dcdf-4e28-95ae-50c52f461966 incomplete Deliverable 2 |  |
+| **YY/YY Q1** (Apr–Jun) |  | Goal: xxx Deliverable 1 Deliverable 2 |  |
 | **YY/YY Q2** (Jul–Sep) *Indicative* |  |  |  |
 
 ## Change Log
