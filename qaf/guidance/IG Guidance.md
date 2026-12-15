@@ -1,6 +1,6 @@
 # IG Guidance
 
-This page contains links to internal and external resources, key standards to follow related to IG and platform specific IG guidance and processes.
+This page contains links to internal and external resources, key standards to follow related to IG and platform specific IG guidance and processes. They are not exhaustive and might not be up to date.
 
 ### Links
 
